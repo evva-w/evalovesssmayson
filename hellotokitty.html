@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      .top-left-text {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+      }
+      .top-right-link {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        background-color: #f0f0f0;
+        padding: 8px 12px;
+        border-radius: 5px;
+        text-decoration: none;
+        color: #000;
+        font-weight: bold;
+    }
+
+    .top-right-link:hover {
+        background-color: #ddd;
+    }
+
+        .cardbox{
+            position: absolute;
+            margin-left: 250px;
+            margin-top: 100px; 
+            width: 220px;
+            height: 350px;
+          }
+          
+          .card1, .card2, .card3{
+            position: absolute;
+            width: 210px;
+            height: 320px;
+            border-radius: 10px;
+          }
+          .card1wrap, .card2wrap, .card3wrap{
+            background: ;
+            position: absolute;
+            width: 170px;
+            height: 170px;
+            margin-left: 17px;
+            margin-top: 57px; 
+            overflow: hidden;
+            border-radius: 5px;
+          }
+          .card1 h3, .card2 h3, .card3 h3{
+            position: absolute;
+            margin-left: 57px;
+            margin-top: -15px; 
+            color: #ffedf8;
+            font-size: 40px;
+            font-weight: bold;
+            font-family: "Arial";
+          }
+          .card1text, .card2text, .card3text{
+            position: absolute;
+            margin-left: 17px;
+            margin-top: 240px; 
+            height: 55px;
+            padding: 5px;
+            border-radius: 5px;
+            font-family: "Arial";
+            font-size: 12px;
+            letter-spacing: 1px;
+            line-height: 1;
+            color: #fff;
+            text-align: center;
+            overflow-y: scroll;
+          }
+          .outfit1, .outfit2, .outfit3{
+            position: absolute;
+            pointer-events: none;
+          }
+          
+          .card1{
+            margin-left: 40px;
+            margin-top: 25px; 
+            transform: rotate(10deg);
+            background-image: linear-gradient(#f782c8, #ff9bd7);
+            box-shadow: 0px 0px 6px #ffedf8; 
+          }
+          .card1img{
+            position: absolute;
+            width: 225px;
+          }
+          .outfit1{
+            margin-left: -40px;
+            width: 220px;
+            filter: drop-shadow(2px -2px 1px #f782c8);
+          }
+          
+          .card1 h3{
+            margin-left: 30px;
+            margin-top: 15px; 
+            text-shadow: -5px 5px 1px #ffe2f1, -8px 8px 1px #ffb0df ;
+          }
+          .card1text{
+            width: 165px;
+             height: 200px; 
+             top: -160px; 
+            background: #ffd3eb;
+          }
+          
+          .card2{
+            background: #451e3e;
+            margin-left: 10px;
+            margin-top: 5px;   
+            background-image: linear-gradient(#f782c8, #ff9bd7);
+            box-shadow: 0px 0px 6px #ffedf8; 
+          }
+          
+          
+          .card2 h3{
+            margin-left: 20px;
+            margin-top: 15px; 
+            text-shadow: -5px 5px 1px #ffe2f1, -8px 8px 1px #ffb0df ;
+          }
+          .card2text{
+            width: 135px;
+             height: 200px; 
+             top: -160px; 
+            background: #ffd3eb;
+          }
+          
+          .card3{
+            margin-left: -30px;
+            margin-top: 15px; 
+            transform: rotate(-10deg);  
+            background-image: linear-gradient(#f782c8, #ff9bd7);
+            box-shadow: 0px 0px 6px #651e3e; 
+          }
+          
+          .card3 h3{
+            margin-left: 30px;
+            margin-top: 15px; 
+            text-shadow: -5px 5px 1px #ffe2f1, -8px 8px 1px #ffb0df ;
+          }
+          
+          .card3text{
+            width: 160px;
+             height: 200px;
+             top: -160px; 
+            background: #ffd3eb;
+          }
+          
+          .card1:hover{transform: rotate(0deg) scale(110%) translate(30px,-5px);
+          }
+          .card2:hover{transform: rotate(0deg) scale(110%) translate(-130px,-25px); }
+          .card3:hover{transform: rotate(-0deg) scale(110%) translate(-130px,10px);}
+          
+          .card1img:hover, .card2img:hover, .card3img:hover{  filter: drop-shadow(1px -1px 5px #ffedf8) saturate(90%);   transform: scale(150%);}
+          
+          .card1img, .card2img, .card3img, .card1, .card2, .card3, .cardbox{
+            -webkit-transition: 1s ease-in-out;
+              -moz-transition: 1s ease-in-out;
+              -o-transition: 1s ease-in-out;
+              transition: 1s ease-in-out;
+          }
+          
+          ::-webkit-scrollbar {
+            width: 0px;
+          }
+          
+          div {
+              cursor:default;
+          } 
+          
+          .notepadimg{
+          top: 210px;
+          left: 200px;
+          position: absolute;
+          height: 240px;
+          transform: rotate(-6deg);
+          width: 50%;
+          top: 235px;
+          left: 205px;
+          position: absolute;
+          transform: rotate(-6deg);
+          
+          color: black;
+          font-size: 10px;
+          text-align: center;
+          line-height: auto;
+          }
+          
+          .notepad{
+          filter: drop-shadow(0px 0px 5px #000);
+          transition: transform .7s ease-in-out;
+          }
+          
+          .notepad:hover{
+          transform: translateX(-80px);
+          }
+          
+          .flower{
+            width: 700px;
+            height: 700px;
+          }
+          
+          /* Start https://www.cursors-4u.com */ * {cursor: url(https://cur.cursors-4u.net/cursors/cur-11/cur1036.cur), auto !important;} /* End https://www.cursors-4u.com */
+          
+    </style>
+</head>
+<body>
+  <div class="top-left-text">ACHOUAK LOVES MAYSON</div>
+
+<a href="clickherekitty.html" class="top-right-link">BRKINI</a>
+
+
+    <div class="cardbox">
+  
+        <div class="card3"><h3>
+      :(</h3>
+        <div class="card3wrap">
+       
+         <img class="card3img" src="" alt="" />
+        <img class="outfit3" src="" alt="" /> 
+        </div>
+            
+        <div class="card3text"><br />•-•<p>BLIIIIIIZ FORGIVE ME</p></div>
+        </div>
+      
+        <div class="card2"><h3>
+      SORRY</h3>
+        <div class="card2wrap">
+        <img class="card2img" src="" alt="" />  
+        <img class="outfit2" src="" alt="" /> 
+        </div>
+        <div class="card2text"><br />•-•<p>I’m really sorry for hurting you. That was never my intention, and I regret it deeply. You mean the world to me, and I want to make things right. Please forgive me—I’m here whenever you want to talk.
+
+            I love you.</p></div>
+        </div>   
+      
+        <div class="card1"><h3>HI BABY</h3>
+        <div class="card1wrap">
+        <img class="card1img" src="" alt="" />
+        <img class="outfit1" src="" alt="" />
+        </div>
+        <div class="card1text"><br />• ILOVEYOU WITH MY WHOLE HEART •<p>click in the button TOP RIGHT</p>
+      </div>
+      <div class="container">
+
+        <div class="notepad">
+        
+        
+        <p class="text2">
+        
+        </p>
+        
+        </div></div>
+        
+        <img class="flower" src="https://proxy.everskies.com/a/https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fe6%2Fa2%2F75%2Fe6a275265b4878f6d03ebcb14fbf8f0d.png" alt="https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fe6%2Fa2%2F75%2Fe6a275265b4878f6d03ebcb14fbf8f0d.png" />
+</body>
+</html>
